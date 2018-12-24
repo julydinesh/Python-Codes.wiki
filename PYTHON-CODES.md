@@ -1,4 +1,4 @@
-**# Mathematical Concepts**
+# Mathematical Concepts
 
 * Sine Approximation
 
